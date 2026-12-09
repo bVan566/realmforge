@@ -1,0 +1,8 @@
+# UTF-16LE files (Rainmeter's Lua bridge only exchanges UTF-8 with a script
+# file saved as UTF-16; Weather.ini holds a degree sign). Git stores them as
+# UTF-8 so diffs are readable and checks them out as UTF-16LE with BOM; eol pins
+# each file's line endings. Files under Scripts/Weather/ are ASCII on purpose.
+Skins/Realmforge/@Resources/Scripts/Realmforge.lua working-tree-encoding=UTF-16LE-BOM eol=lf
+Skins/Realmforge/@Resources/Scripts/Notify.lua     working-tree-encoding=UTF-16LE-BOM eol=lf
+Skins/Realmforge/@Resources/Scripts/Weather.lua    working-tree-encoding=UTF-16LE-BOM eol=lf
+Skins/Realmforge/Weather/Weather.ini               working-tree-encoding=UTF-16LE-BOM eol=crlf

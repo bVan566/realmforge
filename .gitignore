@@ -1,0 +1,6 @@
+# Private per-user files. They live in %APPDATA%\Rainmeter\Realmforge\, outside
+# the repository, but must never be committed if copied in for testing.
+Credentials.ini
+WeatherCache.ini
+*.rmskin
+dist/
