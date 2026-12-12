@@ -54,7 +54,7 @@ W × H at 100% scale with default settings. "Fixed" means the size never changes
 | Notification Panel (`Notifications`) | 260 × 128 | Fixed (5 rows) | — | 260 × 108 |
 | Performance Panel (`Performance`) | 240 × 174 | Dynamic: H = 30 + 20 × rows shown + 44 if the graph is shown | 50 (1 row, no graph) to 174 (5 rows + graph) | 240 × (H − 20) |
 | User Profile (`Profile`) | 230 × 88 | Dynamic: see §1.4 | 56 to 104 | 230 × (H − 20) |
-| Media Player (`Media`) | 270 × 118 | Fixed | — | 270 × 98 |
+| Media Player (`Media`) | 270 × 130 | Fixed | — | 270 × 110 |
 | Wallpaper Manager (`Wallpaper`) | 240 × 188 | Fixed | — | 240 × 168 |
 | Application Library (`Library`) | 324 × 252 | Fixed | — | 324 × 232 |
 | Application Launcher bars (`Launcher`, `Launcher2`, `Launcher3`) | 310 × 44 (horizontal, 8 slots) | Dynamic: see §1.4 | 44 × 44 (1 slot) to 462 × 44 (12 slots); vertical bars swap W and H | **No header** |
@@ -145,7 +145,7 @@ Coordinates are X, Y from the module's top-left corner. "Right edge" means X = W
   - up to three optional small lines, 16 px apart from Y 50.
 - H = the larger of (the text bottom + 6) and 84 when the avatar is shown. That gives 56 to 104; the default is 88.
 
-**Media Player (270 × 118)**
+**Media Player (270 × 130)**
 - Header: the title is on the left and the player name on the right (120 wide).
 - Album art 56 × 56 at 8, 26, cropped to fill. With no art it shows `media.png`.
 - Track, artist and album text from X 72 at Y 26, 44 and 60.

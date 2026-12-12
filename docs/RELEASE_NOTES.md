@@ -1,5 +1,9 @@
 # Realmforge release notes
 
+## Unreleased
+
+- Media Player: in the neutral theme the panel is 12 px taller, so the buttons no longer stick out below it.
+
 ## 1.0.0-RC2 (release candidate, 2026-12-11)
 
 - **Ironbound theme**: obsidian panels, engraved brass frames and an accent inlay, with six accent presets. Original artwork by Raven Six Creative, CC BY-NC-SA 4.0. Choose it in Realmforge Settings → Themes. On the test PC the artwork raises idle use from about 2 % to about 4 % of one CPU core.
