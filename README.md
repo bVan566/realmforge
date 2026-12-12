@@ -8,8 +8,8 @@ A modular desktop suite for [Rainmeter](https://www.rainmeter.net/) by **Raven S
 </p>
 
 <p align="center">
-  <img src="docs/media/realmforge-desktop.jpg" width="900" alt="Realmforge on a Windows desktop: performance, GPU, memory, network, storage and CPU monitors on the left; notification panel, application library, user profile, clock and weather in the middle; task manager, system controls, media player and wallpaper manager on the right; the setup wizard open in front and the application launcher bar along the bottom">
-  <br><em>The neutral theme (default), shown in RC1.</em>
+  <a href="docs/media/realmforge-modules.jpg"><img src="docs/media/realmforge-modules.jpg" width="900" alt="Every Realmforge module in the Ironbound theme: CPU, memory, GPU, network, storage, application library, performance panel, user profile, notifications, media player, wallpaper manager, clock, weather, tasks, system controls and two application launcher bars"></a>
+  <br><em>Every module, in the Ironbound theme. Names shown are placeholders.</em>
 </p>
 
 Realmforge is free community software. There are no subscriptions, advertising or paid features.
