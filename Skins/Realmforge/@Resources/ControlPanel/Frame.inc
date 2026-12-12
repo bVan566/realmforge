@@ -11,7 +11,7 @@ Update=1000
 Group=RF_ControlPanel
 AccurateText=1
 OnRefreshAction=[!ZPos 1]
-ContextTitle=Close Control Panel
+ContextTitle=Close Realmforge Settings
 ContextAction=[!DeactivateConfig]
 
 [Variables]
@@ -61,7 +61,7 @@ AntiAlias=1
 X=14
 Y=16
 StringAlign=LeftCenter
-Text=Realmforge Control Panel
+Text=Realmforge Settings
 
 [MeterCPVersion]
 Meter=String

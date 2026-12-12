@@ -177,3 +177,69 @@ WA_Refit=
 WA_Managed=
 WA_Prior=
 WA_PriorType=
+
+; ---- Optional theme presentation layers (Core\ThemeArt.inc) ----
+; A theme turns image layers on with T_Art=1 and names its images in its own
+; Theme.inc. These defaults keep them off, so themes written before the layers
+; existed (and the Neutral theme) look exactly as before. Sizes are unscaled.
+T_Art=0
+; Extra inset of header text and header buttons, for themes whose frame has
+; corner ornaments the text must clear.
+T_HeadInset=0
+; Extra space (px) above footer lines that sit at a module's bottom edge, for
+; frames whose bottom border would otherwise touch them.
+T_FootInset=0
+; Lift (px) for the Storage folder button row, to centre it above a frame's
+; bottom border.
+T_FolderRowLift=0
+; 1 = centre the Storage folder button row horizontally (0 = left aligned).
+T_FolderRowCenter=0
+; 1 = centre module titles and move the items on the right of a header into
+; the module body (bar rows, footers, the Tasks tab row). Set StyleTitle to
+; StringAlign=CenterCenter as well.
+T_HeadCenter=0
+; Panel frame: one square image cut into nine pieces (corners keep their
+; proportions at every scale). T_FrameC = drawn corner size.
+T_FrameImg=
+T_FrameC=16
+T_FrameCropTL=
+T_FrameCropT=
+T_FrameCropTR=
+T_FrameCropL=
+T_FrameCropC=
+; Frame centre: an image (T_FrameImgC, cropped by T_FrameCropC) and/or a flat
+; fill (T_FrameFillC). A flat fill is much cheaper to redraw than a stretched
+; image, so use it when the centre of the art is a single colour.
+T_FrameImgC=
+T_FrameFillC=0,0,0,0
+T_FrameCropR=
+T_FrameCropBL=
+T_FrameCropB=
+T_FrameCropBR=
+; Header inlay, tinted with the accent colour, drawn between the frame corners.
+T_HeadImg=
+T_HeadCrop=
+; Resource bars: recessed track (9-slice) and a fill tinted with the accent,
+; shown in proportion to the value.
+T_BarTrackImg=
+T_BarTrackMargins=0,0,0,0
+T_BarFillImg=
+T_BarFillMargins=0,0,0,0
+; Icon buttons and shortcut slots: housing behind the icon, inlay on hover.
+T_ButtonImg=
+T_ButtonAccImg=
+T_SlotImg=
+; Tab and selection highlight image (tinted with the accent); empty = colour only.
+T_SelImg=
+T_SelCrop=
+; Profile picture surround (drawn over the 50 px picture, transparent centre).
+T_PortraitImg=
+; Application Launcher housing (horizontal 9-slice with fixed end caps).
+T_LauncherImg=
+T_LauncherMargins=0,0,0,0
+; Set by a module to leave out the panel frame or header layers (Launcher).
+RF_NoFrameArt=0
+RF_NoHeadArt=0
+; Colour of "on" text in a module header (empty = the accent colour). Themes
+; whose header is drawn in the accent set a contrasting colour here.
+T_ColHeadOn=

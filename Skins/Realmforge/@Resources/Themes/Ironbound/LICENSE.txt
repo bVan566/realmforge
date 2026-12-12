@@ -1,0 +1,12 @@
+Ironbound theme for Realmforge - licence
+
+Copyright (c) 2026 Raven Six Creative.
+
+- Images\, Icons\ and Preview.png: original artwork, licensed under
+  Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International
+  (CC BY-NC-SA 4.0), the same licence as Realmforge's other theme artwork.
+  You may share and adapt it non-commercially, with credit and under the
+  same licence. See LICENSE-ARTWORK.md in the Realmforge folder, or
+  https://creativecommons.org/licenses/by-nc-sa/4.0/
+- Theme.inc and Styles.inc: settings files, MIT like the rest of
+  Realmforge's software.

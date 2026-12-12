@@ -35,7 +35,10 @@ function Initialize()
       SKIN:Bang('!CommandMeasure', 'MeasureWAHelper', 'Run')
     end,
   })
-  SKIN:Bang('!SetOption', 'MeterWAToggle', 'FontColor', on() and var('T_ColAccent') or var('T_ColTextDim'))
+  -- 'On' uses the theme's header-active colour (T_ColHeadOn), else the accent.
+  local onCol = var('T_ColHeadOn', '')
+  if onCol == '' then onCol = var('T_ColAccent') end
+  SKIN:Bang('!SetOption', 'MeterWAToggle', 'FontColor', on() and onCol or var('T_ColTextDim'))
 end
 
 function Label() return on() and 'Reserve: On' or 'Reserve: Off' end

@@ -26,7 +26,7 @@
 
 Realmforge's licenses: software MIT, original theme artwork CC BY-NC-SA 4.0, branding all rights reserved (see `LICENSE`, `LICENSE-ARTWORK.md`). Checked against everything Realmforge uses or ships:
 
-- **Bundled third-party files: none.** Every packaged file is Realmforge's own: skins and scripts (MIT) and the neutral theme's icons, drawn by Realmforge's own script (CC BY-NC-SA 4.0 as artwork; the script itself is MIT).
+- **Bundled third-party files: none.** Every packaged file is Realmforge's own: skins and scripts (MIT), the neutral theme's icons, drawn by Realmforge's own script (CC BY-NC-SA 4.0 as artwork; the script itself is MIT), and the Ironbound theme's original artwork (CC BY-NC-SA 4.0; confirmed as Raven Six Creative's own by the project owner, 2026-12-11).
 - **Rainmeter (GPL-2.0) and its built-in plugins:** not bundled or modified. Skins are configuration and scripts run by Rainmeter, which is how Rainmeter skins are normally distributed. No conflict.
 - **Windows components (PowerShell, .NET, Segoe UI, Consolas):** used from the user's Windows installation, not redistributed. No conflict.
 - **WeatherAPI.com:** a service each user accesses with their own key; no data or key is distributed, and attribution and the disclaimer are shown as their terms require. No conflict.

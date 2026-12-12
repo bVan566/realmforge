@@ -20,7 +20,7 @@ CPW=600
 CPH=380
 CX=24
 SetupSteps=7
-RF_Status=You can change everything later in the Control Panel.
+RF_Status=You can change everything later in Realmforge Settings.
 @IncludeControls=#@#ControlPanel\Controls.inc
 
 ; A new install opens the wizard at 0,0 (Rainmeter's default for a new

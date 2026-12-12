@@ -201,7 +201,7 @@ $p | Set-Content -Encoding utf8NoBOM "$out\General.ini"
 # ------------------------------------------------------------------ Modules
 $script:n = 0
 $mods = "Profile","CPU","Memory","GPU","Clock","Weather","Storage","Launcher","Library","Tasks","Media","Network","Performance","SystemControls","Notifications","ThemeManager","Wallpaper"
-$p = Hdr 1 "Modules" "Show, hide, lock or reset each module. The Theme Manager lives in the Control Panel (Themes)."
+$p = Hdr 1 "Modules" "Show, hide, lock or reset each module. The Theme Manager lives in Realmforge Settings (Themes)."
 $y = 92
 foreach ($m in $mods) {
   $script:n++
@@ -279,7 +279,7 @@ $p = Hdr 13 "Appearance" "Theme and colour overrides. Overrides are stored separ
 $p += Section 100 "Theme"
 $p += (Label 128 "Active theme" "Themes are folders in @Resources\Themes. Each provides tokens (Theme.inc) and meter styles (Styles.inc).") + (Val 128 "ThemeLabel()") + (Btn 513 128 "Themes..." "[!ActivateConfig `"#CURRENTCONFIG#`" `"Themes.ini`"]" "Open the Theme Manager" 56)
 $p += Section 166 "Overrides"
-$p += (Label 194 "Accent colour") + (Val 194 "AccentLabel()") + (Btn 513 194 "Next" (Lua "CycleAccent()") $null 56)
+$p += (Label 194 "Accent colour") + (Val 194 "AccentLabel()") + (Btn 513 194 "Next" (Lua "CycleAccent()") "Next preset of the active theme" 56) + (Btn 575 194 "Custom..." (Lua "CustomAccent(194)") "Type any colour as #RRGGBB or R,G,B, then press Enter" 70)
 $p += Stepper 222 "Opacity" "Pct255('UIOpacity')" "UIOpacity" 15 40 255 "Realmforge"
 $p += (Label 250 "Reset appearance overrides" "Backs up first, then returns to the theme's own colours.") + (Btn 513 250 "Reset" (Lua "ResetAppearance()") $null 56)
 $p | Set-Content -Encoding utf8NoBOM "$out\Appearance.ini"

@@ -1,6 +1,6 @@
 # Realmforge user guide (1.0.0-RC1)
 
-This guide covers setup and the parts that need a decision from you. Everything else is on the Control Panel pages, and every page says what its settings do.
+This guide covers setup and the parts that need a decision from you. Everything else is on the Realmforge Settings pages, and every page says what its settings do.
 
 ## Install
 
@@ -24,11 +24,11 @@ The wizard has 7 short steps. Every change applies immediately, every step can b
 6. **Application shortcuts**: your first launcher shortcuts.
 7. **Layout**: place the modules in their default positions, then **Finish**.
 
-You can change all of it later in the Control Panel. General → **Run setup again** reopens the wizard.
+You can change all of it later in Realmforge Settings. General → **Run setup again** reopens the wizard.
 
 ## Everyday use and customization
 
-Open the **Control Panel** from the System Controls module, from any module's right-click menu, or from Rainmeter's Manage window (`Realmforge\ControlPanel`). The pages on the left cover each area:
+Open **Realmforge Settings** with the **Realmforge** button in the System Controls module, from any module's right-click menu, or from Rainmeter's Manage window (`Realmforge\ControlPanel`). The pages on the left cover each area:
 
 - **General**: monitor, scale, opacity, lock positions, default layout, run setup again.
 - **Modules**: show, hide, lock or reset each module. Drag modules to place them (unless positions are locked).
@@ -43,7 +43,7 @@ Open the **Control Panel** from the System Controls module, from any module's ri
 
 Realmforge does not provide weather data itself. You choose a weather service, and your computer asks that service directly. Nothing is requested until you choose. Raven Six Creative does not run a server, does not share an API key and does not pay for weather requests.
 
-Open **Control Panel → Weather** (or step 3 of the wizard) and choose one of these.
+Open **Realmforge Settings → Weather** (or step 3 of the wizard) and choose one of these.
 
 ### Upgrading from a build that used Open-Meteo
 
@@ -59,11 +59,11 @@ Open-Meteo is no longer offered: its licence does not cover a free app published
 
 - The free plan shows today plus 2 days.
 - **Your key is personal.** WeatherAPI.com's terms forbid sharing it. Realmforge keeps it only on your computer, in `%APPDATA%\Rainmeter\Realmforge\Credentials.ini`. It is never written to your settings, backups, exported layouts or the Rainmeter log. Don't send that file to anyone. To replace the key, click **Enter...** again and then **Test**. **Remove** deletes the key from your computer.
-- The module shows "Powered by WeatherAPI.com" and a short "Informational only" notice. Click the notice (or open Control Panel → Weather → **Disclaimer**) to read the full weather disclaimer. The Disclaimer tab also links to WeatherAPI.com's terms, documentation and attribution guidance.
+- The module shows "Powered by WeatherAPI.com" and a short "Informational only" notice. Click the notice (or open Realmforge Settings → Weather → **Disclaimer**) to read the full weather disclaimer. The Disclaimer tab also links to WeatherAPI.com's terms, documentation and attribution guidance.
 
 ### No weather
 
-Choose **Turn off** (Control Panel) or **Skip weather** (wizard). Realmforge makes no weather requests and hides the Weather module. "Skip setup" and "Show all" will not bring it back. Choose WeatherAPI.com to turn it on again.
+Choose **Turn off** (Realmforge Settings) or **Skip weather** (wizard). Realmforge makes no weather requests and hides the Weather module. "Skip setup" and "Show all" will not bring it back. Choose WeatherAPI.com to turn it on again.
 
 ### Location, units and updates
 
@@ -77,7 +77,7 @@ The module keeps showing the last update with its time ("Offline - data from 4:1
 
 ## Desktop work area (keep maximized windows clear of your modules)
 
-Control Panel → **Work Area**. It is off on a fresh install.
+Realmforge Settings → **Work Area**. It is off on a fresh install.
 
 1. Choose the monitor (Next) and set how many pixels to reserve on each edge: use - and + (10 px steps) or Edit to type a value. **Fit to modules** measures the modules docked to each edge of that monitor and fills in the margins for you; you can still adjust them.
 2. Press **Apply** (or Toggle). Rainmeter reloads its skins once, then maximized windows stop at the margins. The preview shows the reserved space (accent colour), the taskbar (grey) and what is left for applications.
@@ -96,25 +96,25 @@ Good to know:
 - **Before uninstalling Realmforge**, turn the reservation off. If you forget, quit and restart Rainmeter after removing the `DesktopWorkArea…` lines from `%APPDATA%\Rainmeter\Rainmeter.ini`, or just quit Rainmeter: the space returns as soon as it exits.
 ## Troubleshooting and recovery
 
-- **A module looks wrong or a setting got lost:** Control Panel → Modules → **Reset** next to that module restores its defaults.
+- **A module looks wrong or a setting got lost:** Realmforge Settings → Modules → **Reset** next to that module restores its defaults.
 - **Undo a lot of changes:** Advanced → **Restore latest backup**. Realmforge backs up before resets; **Back up** makes one now. Backups are in `%APPDATA%\Rainmeter\Realmforge\Backups\`.
 - **Start over:** Advanced → **Reset entire suite** (click twice to confirm). It backs up first, then restores every default. Your weather key is kept.
 - **Modules disappeared or are off-screen:** General → Monitor (choose the right one), then General → **Apply default layout**.
 - **Maximized windows cover the modules:** Work Area → make sure the reservation is On and Keep it in place is On; press **Apply** to re-apply it now.
 - **Maximized windows don't fill the screen after removing Realmforge:** quit Rainmeter, or remove the `DesktopWorkArea…` lines from `%APPDATA%\Rainmeter\Rainmeter.ini`.
-- **Weather says Offline or shows an error:** hover the message for the reason; Control Panel → Weather → **Test** checks a WeatherAPI.com key. Deleting `WeatherCache.ini` from the Realmforge folder is safe.
+- **Weather says Offline or shows an error:** hover the message for the reason; Realmforge Settings → Weather → **Test** checks a WeatherAPI.com key. Deleting `WeatherCache.ini` from the Realmforge folder is safe.
 - **"Unsupported folder name":** see Known limitations below.
 - **Something else:** Rainmeter's tray icon → About → Log (turn logging on in Rainmeter's settings first) shows errors. Include it when you report a problem; it never contains your weather key.
 
 ## Uninstall
 
-1. Control Panel → Work Area → if the reservation is On, press **Restore Windows work area**.
+1. Realmforge Settings → Work Area → if the reservation is On, press **Restore Windows work area**.
 2. In Rainmeter's Manage window, unload the Realmforge skins, then delete the `Realmforge` folder from your Rainmeter Skins folder.
 3. To remove your settings too, delete `%APPDATA%\Rainmeter\Realmforge\`.
 
 ## Known limitations
 
-- **Folder names with non-Latin letters.** If your Windows user name, or the folder where Rainmeter keeps its skins, contains letters outside Western European alphabets (for example Cyrillic, Greek, Chinese or Japanese), the Control Panel cannot read or write its files and says "Unsupported folder name". This is a limitation of Rainmeter's Lua scripting. Workaround: install Rainmeter as a portable copy in a folder like `C:\Rainmeter` (Latin letters only) and install Realmforge there. Text you type, such as names, tasks and notes, can use any language.
+- **Folder names with non-Latin letters.** If your Windows user name, or the folder where Rainmeter keeps its skins, contains letters outside Western European alphabets (for example Cyrillic, Greek, Chinese or Japanese), Realmforge Settings cannot read or write its files and says "Unsupported folder name". This is a limitation of Rainmeter's Lua scripting. Workaround: install Rainmeter as a portable copy in a folder like `C:\Rainmeter` (Latin letters only) and install Realmforge there. Text you type, such as names, tasks and notes, can use any language.
 - Weather from WeatherAPI.com has only been tested with an invalid key so far.
 - Native Windows notifications and calendar integration are not included.
 - CPU and GPU temperatures show "Unavailable": Windows has no built-in sensor access, and the plugins that read them need separate apps.

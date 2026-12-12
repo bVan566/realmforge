@@ -366,7 +366,7 @@ local function optedOut(m) return m == 'Weather' and var('Weather_Provider', '')
 
 function ModState(m)
   if tonumber(var('Mod_' .. m .. '_Ready')) ~= 1 then return 'Planned' end
-  if isPanel(m) then return 'In Control Panel' end
+  if isPanel(m) then return 'In Settings' end
   return IsOn(m) and 'Shown' or 'Hidden'
 end
 
@@ -590,6 +590,7 @@ function ListDone()
 end
 
 -- ------------------------------------------------------------- appearance ---
+-- Built-in presets; a theme may offer its own with T_Accents (see accents()).
 local ACCENTS = {
   { 'Blue',   '90,160,240,255' },
   { 'Teal',   '60,190,180,255' },
@@ -632,16 +633,43 @@ function SetAppearance(key, value)
   SKIN:Bang('!Refresh')
 end
 
+-- The active theme's presets: T_Accents=Name|R,G,B,A|Name|R,G,B,A|...
+-- Themes without it get the built-in list.
+local function accents()
+  local list, s = {}, var('T_Accents', '')
+  local parts = {}
+  for p in s:gmatch('[^|]+') do parts[#parts + 1] = p:match('^%s*(.-)%s*$') end
+  for i = 1, #parts - 1, 2 do list[#list + 1] = { parts[i], parts[i + 1] } end
+  return #list > 0 and list or ACCENTS
+end
+
 function AccentLabel()
   local cur = var('T_ColAccent', '')
-  for _, a in ipairs(ACCENTS) do if a[2] == cur then return a[1] end end
-  return 'Theme default'
+  for _, a in ipairs(accents()) do if a[2] == cur then return a[1] end end
+  return 'Custom (' .. cur:gsub(',255$', '') .. ')'
 end
 
 function CycleAccent()
-  local cur, idx = var('T_ColAccent', ''), 0
-  for i, a in ipairs(ACCENTS) do if a[2] == cur then idx = i end end
-  SetAppearance('T_ColAccent', ACCENTS[(idx % #ACCENTS) + 1][2])
+  local list, cur, idx = accents(), var('T_ColAccent', ''), 0
+  for i, a in ipairs(list) do if a[2] == cur then idx = i end end
+  SetAppearance('T_ColAccent', list[(idx % #list) + 1][2])
+end
+
+-- Custom accent: #RRGGBB, RRGGBB or R,G,B (0-255). Returns R,G,B,255 or nil.
+local function parseColour(s)
+  s = s:gsub('%s', '')
+  local h = s:match('^#?(%x%x%x%x%x%x)$')
+  if h then
+    return string.format('%d,%d,%d,255', tonumber(h:sub(1, 2), 16), tonumber(h:sub(3, 4), 16), tonumber(h:sub(5, 6), 16))
+  end
+  local r, g, b = s:match('^(%d+),(%d+),(%d+)$')
+  r, g, b = tonumber(r), tonumber(g), tonumber(b)
+  if r and g and b and r <= 255 and g <= 255 and b <= 255 then return string.format('%d,%d,%d,255', r, g, b) end
+end
+
+function CustomAccent(y)
+  local cur = var('T_ColAccent', ''):gsub(',255$', '')
+  AskInput('accent', 176, y - 11, 250, cur)
 end
 
 function ResetAppearance()
@@ -1902,7 +1930,7 @@ end
 
 function TestNotification()
   if not IsOn('Notifications') then status('Show the Notification Panel first (Modules page)') return end
-  SKIN:Bang('!CommandMeasure', 'MeasureNotify', "Post('test','Test notification from the Control Panel.')", 'Realmforge\\Notifications')
+  SKIN:Bang('!CommandMeasure', 'MeasureNotify', "Post('test','Test notification from Realmforge Settings.')", 'Realmforge\\Notifications')
   status('Test notification sent')
 end
 
@@ -2054,6 +2082,9 @@ function OpenWindowsBackground() SKIN:Bang('["ms-settings:personalization-backgr
 function InputDoneD(purpose, text)
   if purpose:match('^wa:[LTRB]$') then WASetMargin(purpose:sub(4), tonumber((text:gsub('[^%d]', ''))) or 0)
   elseif purpose == 'pname' then Set('Profile_Name', esc(text), 'RF_Profile')
+  elseif purpose == 'accent' then
+    local c = parseColour(text)
+    if c then SetAppearance('T_ColAccent', c) else status('Type a colour as #RRGGBB or R,G,B (0-255)') end
   elseif purpose == 'geo' then GeoSearch(text)
   elseif purpose == 'wxkey' then
     local p = wxProvider()

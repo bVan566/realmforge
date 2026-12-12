@@ -1,6 +1,6 @@
 # Realmforge
 
-A modular desktop suite for [Rainmeter](https://www.rainmeter.net/) by **Raven Six Creative**. One package gives you system monitors, a clock, weather, an app launcher and library, media controls, tasks and notes, and more, all configured from one Control Panel with no file editing.
+A modular desktop suite for [Rainmeter](https://www.rainmeter.net/) by **Raven Six Creative**. One package gives you system monitors, a clock, weather, an app launcher and library, media controls, tasks and notes, and more, all configured from one Realmforge Settings window with no file editing.
 
 <p align="center">
   <img src="docs/media/realmforge-desktop.jpg" width="900" alt="Realmforge on a Windows desktop: performance, GPU, memory, network, storage and CPU monitors on the left; notification panel, application library, user profile, clock and weather in the middle; task manager, system controls, media player and wallpaper manager on the right; the setup wizard open in front and the application launcher bar along the bottom">
@@ -9,17 +9,19 @@ A modular desktop suite for [Rainmeter](https://www.rainmeter.net/) by **Raven S
 Realmforge is free community software. There are no subscriptions, advertising or paid features.
 
 > **Release candidate 1.0.0-RC1**, available for community use and feedback. See the [release notes](docs/RELEASE_NOTES.md) for what is included and known limitations.
+>
+> The source here is newer than the RC1 package: it adds the **Ironbound** theme and renames the "Control Panel" to **Realmforge Settings**. See "Unreleased" in the release notes.
 
 ## Features
 
-- **Control Panel**: every setting on one window, with descriptions. No `.ini` editing.
+- **Realmforge Settings**: every setting on one window, with descriptions. No `.ini` editing.
 - **First-run setup wizard**: monitor and scale, clock, weather, modules and layout. Every step can be skipped.
 - **System monitoring**: CPU, memory, GPU, network, storage and a combined performance panel.
 - **Clock & date**, **user profile**, **system controls** (lock, sleep, sign out, restart and shut down, each confirmed).
 - **Application Launcher** (up to 3 bars) and **Application Library** (up to 6 categories), with a shared shortcut editor.
 - **Media player** for whatever app is playing, **tasks and notes**, **notification panel**, **wallpaper manager**.
-- **Weather** (optional): WeatherAPI.com with your own free key, set up from the Control Panel. Off until your key passes Test, and can stay off.
-- **Themes and layouts**: save and apply layouts, import and export them, and switch themes. Ships with a clean neutral theme.
+- **Weather** (optional): WeatherAPI.com with your own free key, set up from Realmforge Settings. Off until your key passes Test, and can stay off.
+- **Themes and layouts**: save and apply layouts, import and export them, and switch themes. Includes a clean neutral theme and Ironbound (engraved brass and obsidian).
 - **Desktop work area** (optional, off by default): reserve screen edges so maximized windows stop beside your modules, with automatic recovery when Windows resets it.
 - **Backups and recovery**: back up, restore, reset one module or everything.
 
@@ -57,7 +59,7 @@ Realmforge is free community software from Raven Six Creative.
 | Part | License |
 |---|---|
 | Software: skins, scripts, theme settings files, tools, documentation | [MIT](LICENSE) |
-| Original theme artwork (the neutral theme's icons in this release) | [CC BY-NC-SA 4.0](LICENSE-ARTWORK.md) |
+| Original theme artwork (the neutral theme's icons and the Ironbound theme) | [CC BY-NC-SA 4.0](LICENSE-ARTWORK.md) |
 | Third-party assets | Their own original licenses ([docs/THIRD_PARTY.md](docs/THIRD_PARTY.md)); none are bundled in this release |
 | bVan! and Raven Six Creative names, logos and branding | All rights reserved |
 | Future custom themes | Licensed individually (license file in each theme's folder) |
@@ -72,7 +74,7 @@ The skin lives in `Skins/Realmforge`. Junction it into your Rainmeter skins fold
 New-Item -ItemType Junction -Path "$([Environment]::GetFolderPath('MyDocuments'))\Rainmeter\Skins\Realmforge" -Target "$PWD\Skins\Realmforge"
 ```
 
-Then load `Realmforge\ControlPanel\General.ini` from Rainmeter's Manage window. Control Panel and setup pages are generated: edit `tools/gen-controlpanel.ps1` and re-run it.
+Then load `Realmforge\ControlPanel\General.ini` from Rainmeter's Manage window. Realmforge Settings and setup pages are generated: edit `tools/gen-controlpanel.ps1` and re-run it.
 
 Build the package (local only):
 

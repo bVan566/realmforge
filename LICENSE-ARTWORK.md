@@ -13,8 +13,9 @@ license (CC BY-NC-SA 4.0).
 
 Image, icon, font and other artwork files created for Realmforge's themes,
 for example everything under `Skins/Realmforge/@Resources/Themes/<theme>/Icons/`
-and `Images/`. In this release that is the neutral theme's icons
-(`@Resources/Themes/Dev/Icons/*.png`).
+and `Images/`. That is the neutral theme's icons
+(`@Resources/Themes/Dev/Icons/*.png`) and the Ironbound theme's images, icons
+and preview (`@Resources/Themes/Ironbound/`).
 
 It does not cover:
 

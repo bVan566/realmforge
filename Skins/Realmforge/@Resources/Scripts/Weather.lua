@@ -217,7 +217,7 @@ local function start()
   end
   P = WX.provider(id)
   if id == 'Off' then
-    message('Weather is turned off. Choose a provider in the Control Panel to turn it on.')
+    message('Weather is turned off. Choose a provider in Realmforge Settings to turn it on.')
     status('', false) redraw() return
   end
   if not P and WX.retired[id] then
@@ -225,7 +225,7 @@ local function start()
     status('Choose a provider again', false) redraw() return
   end
   if not P then
-    message('Choose a weather provider in the Control Panel (Weather) to start. Click here.')
+    message('Choose a weather provider in Realmforge Settings (Weather) to start. Click here.')
     status('No provider selected', false) redraw() return
   end
   setFooter()
@@ -233,11 +233,11 @@ local function start()
   if P.needsKey then
     key = WX.readKV(userDir .. 'Credentials.ini')[P.id .. '_Key']
     if not key or key == '' then
-      message('Enter your own ' .. P.name .. ' API key in the Control Panel (Weather). Click here.')
+      message('Enter your own ' .. P.name .. ' API key in Realmforge Settings (Weather). Click here.')
       status('API key needed', true) redraw() return
     end
     if var('Weather_KeyOK', '0') ~= '1' then
-      message('Click Test next to your API key in the Control Panel (Weather) to start. Click here.')
+      message('Click Test next to your API key in Realmforge Settings (Weather) to start. Click here.')
       status('Key not tested yet', true) redraw() return
     end
   end
