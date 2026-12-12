@@ -1,4 +1,4 @@
-# Realmforge user guide (1.0.0-RC1)
+# Realmforge user guide (1.0.0-RC2)
 
 This guide covers setup and the parts that need a decision from you. Everything else is on the Realmforge Settings pages, and every page says what its settings do.
 

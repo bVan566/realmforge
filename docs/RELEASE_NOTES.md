@@ -1,11 +1,13 @@
 # Realmforge release notes
 
-## Unreleased (in the source, not yet in a package)
+## 1.0.0-RC2 (release candidate, 2026-12-11)
 
-- **Ironbound theme**: obsidian panels, engraved brass frames and an accent inlay, with six accent presets. Original artwork by Raven Six Creative, CC BY-NC-SA 4.0. Choose it in Realmforge Settings → Themes. It uses slightly more idle CPU than the neutral theme because of the artwork.
+- **Ironbound theme**: obsidian panels, engraved brass frames and an accent inlay, with six accent presets. Original artwork by Raven Six Creative, CC BY-NC-SA 4.0. Choose it in Realmforge Settings → Themes. On the test PC the artwork raises idle use from about 2 % to about 4 % of one CPU core.
 - **Custom accent colour**: Realmforge Settings → Appearance → Custom...
 - **"Control Panel" is now "Realmforge Settings"**, so it is not mistaken for the Windows one. In System Controls, the "Suite" button is now "Realmforge" and "Settings" (Windows Settings) is now "Windows".
 - Themes can add optional frame, button and header artwork (see [THEMES.md](THEMES.md)). Themes without it look the same as before.
+
+Upgrading from RC1 keeps your settings, layouts, shortcuts and tasks, and your current theme. The known limitations listed under RC1 still apply.
 
 ## 1.0.0-RC1 (release candidate, 2026-12-09)
 

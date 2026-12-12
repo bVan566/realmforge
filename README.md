@@ -8,9 +8,7 @@ A modular desktop suite for [Rainmeter](https://www.rainmeter.net/) by **Raven S
 
 Realmforge is free community software. There are no subscriptions, advertising or paid features.
 
-> **Release candidate 1.0.0-RC1**, available for community use and feedback. See the [release notes](docs/RELEASE_NOTES.md) for what is included and known limitations.
->
-> The source here is newer than the RC1 package: it adds the **Ironbound** theme and renames the "Control Panel" to **Realmforge Settings**. See "Unreleased" in the release notes.
+> **Release candidate 1.0.0-RC2**, available for community use and feedback. See the [release notes](docs/RELEASE_NOTES.md) for what is included and known limitations.
 
 ## Features
 
@@ -34,7 +32,7 @@ Realmforge is free community software. There are no subscriptions, advertising o
 ## Install
 
 1. Install Rainmeter from [rainmeter.net](https://www.rainmeter.net/).
-2. Double-click `Realmforge_1.0.0-RC1.rmskin` and choose **Install**.
+2. Double-click `Realmforge_1.0.0-RC2.rmskin` and choose **Install**.
 3. The setup wizard opens. Follow it, or choose **Skip setup** to keep the defaults.
 
 **Upgrading:** install the new package over the old one. Your settings, layouts, shortcuts, tasks and backups live in `%APPDATA%\Rainmeter\Realmforge\` and are kept. The wizard opens after the install and says your settings were kept; just close it.

@@ -142,6 +142,17 @@ Rainmeter 4.5.28's real installer (`SkinInstaller.exe`) on the development machi
 | Upgrade: settings kept | All 29 user files (settings, appearance, tasks, launchers, library, notifications, wallpapers, backups, layouts, `Credentials.ini`) byte-identical before and after (weather cache excluded). Pass |
 | Upgrade: behaviour | Same modules loaded; wizard opened with "Realmforge is already set up and your settings were kept"; live weather with the owner's key; Weather module at its saved position after the restart (250 px wide). No log errors. Pass |
 
+### RC2 install and upgrade test, 2026-12-11
+
+Same method as for RC1 (Rainmeter 4.5.28, `SkinInstaller.exe`, development account, everything backed up and restored).
+
+| Check | Result |
+|---|---|
+| Clean install | Action "Add"; skin files identical to the source; wizard opened; only the two documented first-load log lines. After "Skip setup", 13 default modules shown and weather off. Pass |
+| Ironbound from the package | Selected and applied through the Theme Manager functions; all shown modules drew correctly, no log errors. Pass |
+| Upgrade from the published RC1 files | Action "Backup and replace"; all 31 user files byte-identical (weather cache excluded); same 11 modules at the same positions; neutral theme kept; no log errors. Pass |
+| Defect found | The wizard footer text was cut off after the rename to Realmforge Settings. Shortened, package rebuilt, wizard checked again; the installer runs were not repeated for this text change. |
+
 ## Manual acceptance checklist (project owner)
 
 Tick each item on the development machine unless it says otherwise.

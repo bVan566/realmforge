@@ -6,7 +6,7 @@
 ; ============================================================================
 
 [Variables]
-RF_Version=1.0.0-RC1
+RF_Version=1.0.0-RC2
 RF_UserDir=#SETTINGSPATH#Realmforge\
 RF_UserSettings=#SETTINGSPATH#Realmforge\Settings.inc
 RF_UserAppearance=#SETTINGSPATH#Realmforge\Appearance.inc

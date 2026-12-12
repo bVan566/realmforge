@@ -7,7 +7,7 @@
 [Variables]
 T_Name=Neutral
 T_Author=Raven Six Creative
-T_Version=1.0.0-RC1
+T_Version=1.0.0-RC2
 T_Description=The default Realmforge theme. Neutral colours and simple icons (icons CC BY-NC-SA 4.0).
 T_ImgDir=#@#Themes\Dev\Images\
 

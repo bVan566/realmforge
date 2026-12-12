@@ -1,4 +1,4 @@
-# Realmforge: Architecture (1.0.0-RC1)
+# Realmforge: Architecture (1.0.0-RC2)
 
 ## Layers
 

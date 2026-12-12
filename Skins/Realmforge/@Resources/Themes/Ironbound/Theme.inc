@@ -8,7 +8,7 @@
 [Variables]
 T_Name=Ironbound
 T_Author=Raven Six Creative
-T_Version=1.0.0-RC1
+T_Version=1.0.0-RC2
 T_Description=Obsidian panels, engraved brass trim and an accent inlay. Artwork CC BY-NC-SA 4.0.
 T_ImgDir=#@#Themes\Ironbound\Images\
 
