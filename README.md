@@ -3,6 +3,11 @@
 A modular desktop suite for [Rainmeter](https://www.rainmeter.net/) by **Raven Six Creative**. One package gives you system monitors, a clock, weather, an app launcher and library, media controls, tasks and notes, and more, all configured from one Realmforge Settings window with no file editing.
 
 <p align="center">
+  <a href="docs/media/realmforge-neutral.jpg"><img src="docs/media/realmforge-neutral.jpg" width="900" alt="Every Realmforge module in the default neutral theme: CPU, memory, GPU, network, storage, application library, performance panel, user profile, notifications, media player, wallpaper manager, clock, weather, tasks, system controls and two application launcher bars"></a>
+  <br><em>Every module in the default neutral theme. Names shown are placeholders.</em>
+</p>
+
+<p align="center">
   <a href="docs/media/realmforge-ironbound.jpg"><img src="docs/media/realmforge-ironbound.jpg" width="900" alt="Realmforge with the Ironbound theme: CPU, memory, GPU, network and storage monitors on the left; clock, weather, tasks and system controls on the right; the application launcher bar along the bottom, all in engraved brass frames with red headers"></a>
   <br><em>The Ironbound theme. Click for full size. The wallpaper is not included.</em>
 </p>
